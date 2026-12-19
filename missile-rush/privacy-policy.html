@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>Privacy Policy for Missile Rush: Jet Escape</h1>
-<p>Last updated: 4 December 2026</p>
+<p>Last updated: 19 December 2026</p>
 
 <p>Missile Rush: Jet Escape ("the app") is a free game made by Varun Punj ("we"). This policy explains what
 information is collected when you use the app.</p>
@@ -30,16 +30,43 @@ tells the app which product was bought and gives it a purchase record (including
 app uses only to deliver the purchase and to restore "No ad breaks" on your other devices. Google's handling of
 payments is described in the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
 
-<h2>Leaderboard and cloud save (Google Play Games)</h2>
-<p>The leaderboard is run by Google Play Games. If you are signed in to Play Games, your scores are sent to
-Google Play Games. If your Play Games profile is public, other players see them together with your Play Games
-name and profile picture; while it is private (new Play Games profiles start private), only you see them. The
-leaderboard screen shows how to make your profile public, if you want to; the app can't change it for you.</p>
-<p>While you are signed in to Play Games, the app also keeps a copy of your game progress (coins, unlocked jets
-and missiles, best score and level, game settings) in Google Play Games' saved games, so it comes back if you
+<h2>Leaderboard</h2>
+<p>The game has an online leaderboard, which we run on Google Firebase (Cloud Firestore and Firebase
+Authentication). While you are signed in to Google Play Games, you appear on it under your Play Games name (the
+gamer name you chose in Play Games). You can switch to a callsign the app picks at random (for example
+"Falcon 482") at any time on the leaderboard screen (SHOWN AS: CALLSIGN); if you are not signed in to Play Games,
+you always appear under your callsign. We never show your real name, email or Google account.</p>
+<p>To keep your place on the board when you reinstall the game or move to a new phone, the app signs in to
+Firebase with your Play Games account. Firebase then holds a random ID for you, linked to your Play Games player
+ID; we do not receive your email address. If you are not signed in to Play Games, the app signs in to Firebase
+anonymously, which creates a random ID not linked to any account. Your best scores of the day, the week and all
+time are stored under that ID with the name shown and the time they were sent, and every player of the game can
+see the names and scores on the board. To have your line removed, write to us at the address below with the
+name it shows.</p>
+<p>The app also reads a few settings for the leaderboard from Firebase Remote Config (for example, how many
+players its list can show). To fetch them, Firebase uses a random ID it creates for this installation of the app;
+no other information about you is sent.</p>
+<p>Once a week, if you have flown in the last two weeks and allow notifications, the app reminds you before the
+weekly board starts over. To say your place, it reads this week's board from Firebase at that moment (your own
+line and the one just above it); it sends nothing about you.</p>
+<p>The game also sends your scores to Google Play Games' own leaderboard while you are signed in to Play Games
+(the Play Games app may show them with your Play Games profile, as your Play Games settings allow).</p>
+
+<h2>Invites</h2>
+<p>You can invite friends with a link from the shop (INVITE FRIENDS). The link carries your random leaderboard ID
+(see above) so the game can tell whose invite it was; it holds nothing else about you: no name, email or account.
+When a friend installs the game from your link, Google Play passes that ID to their copy of the game, which records
+it on our Firebase server with the friend's own random ID and the time. When your friend reaches the level the
+invite asks for, the record is marked, and you both get coins in the game. An invite record holds only those two
+random IDs, the time, and whether each step is done; it is kept so that no invite pays twice. To have one removed,
+write to us at the address below.</p>
+
+<h2>Cloud save (Google Play Games)</h2>
+<p>While you are signed in to Play Games, the app keeps a copy of your game progress (coins, unlocked jets
+and missiles, best score and level, game settings, your leaderboard callsign and SHOWN AS choice) in Google Play Games' saved games, so it comes back if you
 reinstall the app, clear its data or move to a new phone. This copy is stored by Google with your Play Games
 account; it is not shared with other players and we cannot see it.</p>
-<p>Your Play Games profile, its visibility (public or private), your saved games and your sign-in are managed by
+<p>Your Play Games profile, your saved games and your sign-in are managed by
 Google, in the Google Play app (your profile picture &gt; Settings &gt; General &gt; Play Games profile) and your
 Google Account settings; see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
 We do not receive your email address or contacts.</p>
@@ -51,6 +78,19 @@ not the codes themselves. The app sends nothing with this request: no code, no a
 your device. Like any website, GitHub receives your IP address with the request; see the
 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
 Codes you have used are saved with your game progress (see above), so each code works once per player.</p>
+
+<h2>Usage statistics (Google Analytics for Firebase)</h2>
+<p>To see how the game is played and improve it, the app uses Google Analytics for Firebase. It records
+in-game actions (for example: a flight started or ended and its score, a level cleared, a screen opened, a
+daily reward claimed, coins earned or spent, an ad offer tapped, the world and look chosen, an item bought on
+Google Play (which item, never your payment details), a promo code used, whether the game may send notifications,
+and how much of the 3D look your phone can draw) together with an app-instance ID created by
+Firebase, your device's advertising ID, the device model and Android version, and the approximate location
+(country or city) Google derives from your IP address. It does not record your name, email, contacts, text you
+type or precise location. We use these statistics only to understand and improve the game; they are not sold
+or shared with anyone else. Google processes them under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+<a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Advertising</h2>
 <p>The app shows ads provided by Google AdMob. To show and measure ads, Google may collect and process:</p>
@@ -67,8 +107,10 @@ and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
 <h2>Your choices</h2>
 <ul>
   <li>If you are in the European Economic Area, the UK or Switzerland, the app asks for your consent
-  before personalized ads are shown. You can change your choice at any time with "Privacy settings"
-  on the app's main menu.</li>
+  before personalized ads are shown and before usage statistics are stored on your device. You can change
+  your choice at any time with "Privacy settings" on the app's main menu.</li>
+  <li>You can turn off the game's reminders in Android's notification settings for the app: "Play reminders",
+  "Leaderboard" (the weekly one), or both.</li>
   <li>You can reset or delete your advertising ID, or opt out of personalized ads, in your
   Android device settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads).</li>
 </ul>
