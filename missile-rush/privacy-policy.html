@@ -25,10 +25,12 @@ Games, backed up there: see below). If you have turned on Android's
 device backup, they may be included in your personal Google backup, which we cannot access.</p>
 
 <h2>In-app purchases</h2>
-<p>The app sells optional coin packs and a one-time "No ad breaks" upgrade through Google Play. Payment is
+<p>The app sells optional coin packs, paint jobs for your jets, two premium worlds (Volcano and Glacier) and a
+one-time "No ad breaks" upgrade through Google Play. Payment is
 handled entirely by Google Play: we never see your card, bank, UPI or other payment details. Google Play
 tells the app which product was bought and gives it a purchase record (including an order number), which the
-app uses only to deliver the purchase and to restore "No ad breaks" on your other devices. Google's handling of
+app uses only to deliver the purchase and to restore your paint jobs, worlds and "No ad breaks" on your other
+devices. Google's handling of
 payments is described in the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
 
 <h2>Leaderboard</h2>
@@ -42,7 +44,9 @@ Firebase with your Play Games account. Firebase then holds a random ID for you, 
 ID; we do not receive your email address. If you are not signed in to Play Games, the app signs in to Firebase
 anonymously, which creates a random ID not linked to any account. Your best scores of the day, the week and all
 time are stored under that ID with the name shown and the time they were sent, and every player of the game can
-see the names and scores on the board. To have your line removed, write to us at the address below with the
+see the names and scores on the board. If you have bought a premium world, your line also carries its pilot
+badge ("volcano", "glacier" or "both"), so other players can see which of these worlds you own; nothing else
+about the purchase is stored there. To have your line removed, write to us at the address below with the
 name it shows.</p>
 <p>The app also reads a few settings for the leaderboard from Firebase Remote Config (for example, how many
 players its list can show). To fetch them, Firebase uses a random ID it creates for this installation of the app;
